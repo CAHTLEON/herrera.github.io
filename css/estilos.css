@@ -1,0 +1,45 @@
+*{padding: 0;
+  margin: 0;
+  box-sizing: border-box; }
+
+  body{font-family: 'Bungee Spice', sans-serif;
+  font-weight: 400;
+  font-style: normal;  }  
+
+  .contenedor{width:80%
+              margin:0 auto;}
+
+header{width: 100%;
+        height: 300px;
+        background: url("../imagenes/Fondo750x422.png");
+        background-size: cover; /*la propiedad cover abarca el 100% de la iamgen*/                
+        background-position:  center center;  }
+ /************ Formato de Foto del perfil ****************/
+ main .perfil{
+     width:150px;       	 height: 150px;     background: blue;
+     border: 10Px solid red;  border-radius: 50%;  margin-top: -95px;
+     margin-bottom: 10px;     margin-left: auto;   margin-right: auto; }
+
+main .perfil img{ 
+    width: 100%;    border-radius: 50%;} 
+
+main .texto h2{
+    text-align: center;    font-size: 35px;    margin: 10px 0;
+}    
+
+main .texto p{
+    font-size: 18px; font-style: italic; margin-bottom: 15px; text-align: justify;}
+
+.boton a{
+    background: teal;
+    text-decoration: none;    /*quita subrayado*/
+    color:rgb(15, 235, 92);    font-size: 18px;    display:block;    padding: 15px 10px;}    
+
+.boton a:hover{
+    background: -moz-radial-gradient(green);}
+
+footer{
+    background: -webkit-gradient(red);    padding: 30px;}
+
+footer p{
+    color: whitesmoke;    text-align: center;    }

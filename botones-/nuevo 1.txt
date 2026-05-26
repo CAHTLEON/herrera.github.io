@@ -1,0 +1,171 @@
+2 <html lang=”en”>
+3 <head>
+4 <nieta charset=”LJTF-8”>
+5 <tit >Botones</ tie> H
+6 [clink rel=”stylesheet” href=”css/estilos.css”>
+7 I<link href=”https://fonts.googleapis.com/css2?family=Roboto&display=swap” relt”
+stylesheet”>
+8 </head>
+9 <bd>
+10
+11 <header>
+12
+13 </header>
+14
+15 <main>
+16 <div class=”perfil”>
+17 <img src=”img/perfil.jpg” alt=”>
+18 </11v>
+19
+23 <p>Lorem ipsum dolor sit amet, consectetur asicingelit.
+20 !
+21 <div class=”texto contenedor”>
+22 < >Noé Zavala</2>
+Conseauuntur ut labore odit eos. eveniet magnam ea ab inventore
+
+/*******************/
+accusamus. Nulla explicabo sit sed vitae consectetur recusandae eos
+quidem quaerat? Necessitatibus, non, hic! Quis, e
+24
+25 <liv c].ass=”boton’>
+26 <a href=”#’>ver Más</a>
+27 </fl:>
+28 </div>
+Jetminima.</j
+29
+3e
+31 </rjlaifl>
+32
+ikf00t’>
+34
+35 <di” class=’contenedor”>
+36 <:>Práctica hecha por:
+37 Noé Zavala - 666 - 0156425</p>
+38 </din
+39 </foue; >
+40 </ocú,>
+41 </htr>
+
+/*****************cssssss******/
+
+1 {
+2 padthng: e;
+3 margin:ø;
+4 box-s’LzLng: border-box;
+5)
+6
+7
+8 bod){
+9 font-famUy: Robot&, sans-serif;
+le )
+11
+12 .contenedor{
+13 wdth:8ø9;
+14 marg’Ln:e auto;
+15 )
+16
+17 heade{ ________ __________________
+18 width:1øø%; L
+19 heLght: Søøpx; ‘f
+20 background: url(../img/portada.png’);
+21 background-size: cover; /Abarcar el 100% de la imagen*/
+22 background-position: center center;
+23 )
+24 ,*main{
+
+20 background: url(’../img/portada.png’);
+21 background-size: cover; /*Abarcar el 100% de la inagen*/
+22 background-position: center center;
+23 }
+24 /*main{
+25 backgÆind:red;____
+26 }*/
+27 r
+28 /***Foto de perfi1”/
+29 main .perfil{
+30 width: lSOp’ ;
+31 height: lSOpx;
+32 background: gray;
+33 border:8px solid #-fff;
+34 border-radius: 50%;
+35 margin-top: -9Spx;
+36 margin-bottom: lOpx;
+37 margin-Left: auto;
+38 margin-right: auto; I
+39
+40 margin: -9Spx auto lOp’ ;
+41
+42
+43 main .perfil_ir’{ ____
+
+______________________
+
+43 }
+44
+45 main .texto h2{
+46 text -aLign:center;
+47 font-size: 35px;
+48 margin:lepx e;
+49 }
+se
+51 main .texto p{
+52 font-size:i 18p>;
+53 font-styLe: italic;
+54 margin-bottom: lSpv;
+55 text-aLign: justify;
+56 }
+57
+58 /****Boton*****/
+59 ________________________
+ca
+61 .boton a{ f
+62 background: teal;
+63 text-decoration: none; /Quita subrayado!
+64 coLor:white;
+65 font-size: 18p>;
+66 dispLay:block; L
+67 padding: lSpx løpv;
+
+
+65 font-size: 16p:;
+66 dispLay:block;
+67 padding:  lOp:;
+68 border-radius: 5p;
+69 width: lOOp;
+70 margin:l5p auto; ! f
+71 text-atign:center;
+72 }
+73
+74 .boton a:hover{
+75 background: *005252;
+76 }
+77 .,,.‚
+78 /******FTER******/
+79 footer{
+80 background: #020202;
+81 padding: 30r;
+82
+83 )
+84
+85 footer p{
+[WT1t;
+
+71 text-aLLgn:center;
+72 )
+73
+74 .boton a:hoverj{
+75 background: #005252;
+76 }
+77
+78 /******F00TER******/
+79 footer{
+80 background: #020202;
+81 padchng: 3Opx;
+82
+83 )
+84
+85 footer n{
+86 coLor:white;
+87 text-oLgn: center;
+88 )
+
